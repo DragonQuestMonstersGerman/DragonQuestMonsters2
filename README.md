@@ -9,8 +9,7 @@ Vollständige deutsche Fanübersetzung beider Game-Boy-Color-Editionen:
 
 [**Deutsche Übersetzung herunterladen – v0.9.0 Beta**](https://github.com/DragonQuestMonstersGerman/DragonQuestMonsters2/releases)
 
-Das Downloadpaket enthält beide Übersetzungspatches,
-QuestPatch und eine Installationsanleitung.
+Das Downloadpaket enthält beide Übersetzungspatches sowie QuestPatch.
 
 ## Installation
 
